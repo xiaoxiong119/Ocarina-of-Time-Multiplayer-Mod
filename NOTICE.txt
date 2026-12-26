@@ -1,0 +1,23 @@
+时之笛双人版  2026-12-26
+本机合作代码在以下项目的基础上修改。COPYING 收录 GNU GPL 第 3 版全文。
+许可适用于对应程序代码。游戏本体、图像、音乐、缓存和个人存档均不在本补丁内。
+
+Hookshot  Copyright (C) 2026 NotRexed and the Hookshot contributors
+Longshot  Copyright (C) 2026 the Longshot contributors
+https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/68
+9a8960ab865aae765d8265963ffbe31e331872ee   GPL-3.0-or-later
+保留上游 src/README.md、src/LICENSE 及第三方组件原始许可声明。
+
+Squadala!  daurosk and contributors
+https://github.com/daurosk/oot-remake-multiplayer/tree/b07b700c81221bc34e86a477d22c56ff78525ba4
+沿用相应源文件的 GPL-3.0-or-later 声明，见上游 LICENSE。
+取自 lichii/hook 的 coop_eye_switch.cpp 和 coop_room_objects.cpp 的固定机关数据已合并并重新生成。
+参考并移植 coop_switch_share、coop_logic_probe、coop_logic_set 的开关处理，
+coop_quest、coop_quests、coop_story 和 coop_story_effects 的任务规则，
+以及 coop_boss_aim、coop_boss_native、coop_brain_state、coop_enemy_forms_game、coop_actor_events、coop_hit_replay
+和 coop_pvp_native 的部分战斗处理。
+2026-12-26，Longshot Duo 社区修改版 0.1.0-preview.2，未获上游官方背书。
+修改涉及 host、nx2/oot_patches.py、tests/coop_downed_room_test.c。
+详细修改见 CHANGELOG.md 与 longshot-duo.patch。新增独立安装、局域网及打包脚本。
+本包程序代码按 GPL-3.0-or-later 提供，无担保。再分发请保留作者、许可和修改声明。
+上游各组件沿用自身许可。游戏、商标和游戏产生的文件不因本补丁获得再分发许可。
